@@ -3,6 +3,8 @@
 日本語テキストをブラウザ内だけで音声に変換する単一ページのツールです。
 テキストはサーバーに送信されません。合成はすべてブラウザ内のWebAssemblyで実行されます。
 
+[chibi-tts-reader](https://qohol.github.io/chibi-tts-reader/)
+
 ## ファイル
 
 - `index.html` — 通常版（約1.1MB）。初回の生成時にモデル約10MBをHugging Faceから取得し、ブラウザ内（IndexedDB）に保存します。2回目以降は取得なしで動きます。
